@@ -1,0 +1,19 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 640px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  color: #222;
+}
+section {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+h2 { margin-top: 0; font-size: 1.1rem; }
+button { cursor: pointer; padding: 0.3rem 0.8rem; margin-right: 0.5rem; }
+input { padding: 0.3rem 0.5rem; margin-right: 0.5rem; }
+ul { padding-left: 1.2rem; }
+.done { text-decoration: line-through; color: #999; }
+.todo-placeholder { color: #b00; font-style: italic; }

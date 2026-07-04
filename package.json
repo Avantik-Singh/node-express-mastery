@@ -1,0 +1,16 @@
+{
+  "name": "node-express-mastery",
+  "version": "1.0.0",
+  "description": "Hands-on Node.js and Express tutorial with progressive examples and exercises",
+  "private": true,
+  "scripts": {
+    "test": "node scripts/run-tests.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "mongoose": "^8.9.0"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.1.0"
+  }
+}

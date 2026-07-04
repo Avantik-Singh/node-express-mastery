@@ -1,0 +1,7 @@
+{
+  "name": "capstone-task-manager",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/tasks.test.js"
+  }
+}

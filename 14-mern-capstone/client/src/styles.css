@@ -1,0 +1,23 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 520px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+  color: #222;
+}
+.subtitle { color: #666; }
+.add-row { display: flex; gap: 0.5rem; margin: 1rem 0; }
+.add-row input { flex: 1; padding: 0.5rem; }
+.add-row button { padding: 0.5rem 1rem; cursor: pointer; }
+.task-list { list-style: none; padding: 0; }
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem;
+  border-bottom: 1px solid #eee;
+}
+.task-list label { display: flex; gap: 0.5rem; align-items: center; cursor: pointer; }
+.done { text-decoration: line-through; color: #999; }
+.delete { border: none; background: none; color: #c00; cursor: pointer; }
+.error { color: #c00; }
