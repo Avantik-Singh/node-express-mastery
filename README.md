@@ -43,6 +43,12 @@ A hands-on tutorial repo that takes you from Node.js fundamentals through Expres
 | 13 | [React Fundamentals](13-react/) | Components, props, state, effects, fetching from your API |
 | 14 | [MERN Capstone](14-mern-capstone/) | Full-stack Task Manager: React + Express + MongoDB |
 
+### Part 4 — React + Tailwind CSS
+
+| # | Module | What you'll learn |
+|---|--------|-------------------|
+| 15 | [React + Tailwind Mastery](15-react-tailwind/) | Utility-first styling: spacing/typography/colors, flex & grid, responsive design, hover/focus states, dark mode, and a capstone dashboard — 5 lessons where you build each UI to match a live target |
+
 ## Running tests
 
 Exercise checks use Node's built-in test runner (no framework needed):

@@ -1,0 +1,10 @@
+/* This one line pulls in ALL of Tailwind (v4). */
+@import "tailwindcss";
+
+/*
+ * By default Tailwind v4 applies dark: styles based on the OS setting
+ * (prefers-color-scheme). For Lesson 4 we want a manual toggle instead,
+ * so we redefine the `dark` variant to activate whenever an ancestor
+ * element has the .dark class:
+ */
+@custom-variant dark (&:where(.dark, .dark *));
